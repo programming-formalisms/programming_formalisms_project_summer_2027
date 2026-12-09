@@ -5,7 +5,7 @@
 [![Check code style](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/actions/workflows/check_code_style.yaml/badge.svg?branch=main)](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/actions/workflows/check_code_style.yaml)
 [![Check links](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/actions/workflows/check_links.yaml/badge.svg)](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/actions/workflows/check_links.yaml)
 [![Check Markdown](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/actions/workflows/check_markdown.yaml/badge.svg)](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/actions/workflows/check_markdown.yaml)
-[![Check package](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/actions/workflows/check_package.yaml/badge.svg)](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/actions/workflows/check_package.yaml)
+[![Check script](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/actions/workflows/check_script.yaml/badge.svg)](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/actions/workflows/check_script.yaml)
 [![Check spelling](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/actions/workflows/check_spelling.yaml/badge.svg)](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/actions/workflows/check_spelling.yaml)
 [![Measure Codecov](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/actions/workflows/measure_code_coverage.yml/badge.svg)](https://github.com/programming-formalisms/programming_formalisms_project_summer_2027/actions/workflows/measure_code_coverage.yml)
 [![codecov](https://codecov.io/github/programming-formalisms/programming_formalisms_project_summer_2027/graph/badge.svg)](https://codecov.io/github/programming-formalisms/programming_formalisms_project_summer_2027)
@@ -23,7 +23,7 @@ Do some analysis on data from an Uppsala weather station.
 ## Internal links
 
 - [`docs/requirements/`](docs/requirements.md): design documents
-- [`src/learners/`](src/learners/README.md): place to put code
+- [`src/main.py`](src/main.py): the script
 - [`learners/`](learners/README.md): place to put non-code
 
 ## Continuous integration scripts

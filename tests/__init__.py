@@ -1,1 +1,1 @@
-"""Tests of the 'weather' package."""
+"""Tests of the project."""

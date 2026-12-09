@@ -1,0 +1,22 @@
+# Install the dependencies and run the script
+name: Check script
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check_script:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run script
+        run: ./scripts/run_script.sh

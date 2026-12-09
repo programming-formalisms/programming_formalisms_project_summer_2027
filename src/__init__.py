@@ -1,1 +1,1 @@
-"""Code for the 'weather' package."""
+"""The source code of the project."""

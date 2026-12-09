@@ -1,10 +1,10 @@
 #!/bin/bash
 #
-# Start a console application, by running 'main.py'
+# Run the script
 #
 # Usage:
 #
-#   ./scripts/run_console.sh
+#   ./scripts/run_script.sh
 #
 #
 #
@@ -14,9 +14,9 @@ if [[ "$PWD" =~ scripts$ ]]; then
     echo " "
     echo "Tip: like this"
     echo " "
-    echo "./scripts/run_console.sh"
+    echo "./scripts/run_script.sh"
     exit 42
 fi
 
 # Run the code
-python3 main.py
+python3 src/main.py

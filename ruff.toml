@@ -1,0 +1,2 @@
+lint.select = ["ALL"]
+lint.ignore = ["ANN", "CPY", "PT", "D211", "D213"]
